@@ -16,6 +16,12 @@ Los 57 cuadernos del temario de la oposición TAI (Técnicos Auxiliares de Infor
 
 Los enlaces llevan siempre a la [última versión](https://github.com/esaiz/temario-tai/releases/latest).
 
+## Apoyar el temario
+
+El temario es gratis, sin registro ni correo. Si te ayuda a aprobar, o simplemente te ahorra horas, puedes invitarme a un café: es voluntario y de la cantidad que quieras.
+
+[![Invitar a un café en Ko-fi](https://img.shields.io/badge/Ko--fi-Invitar_a_un_caf%C3%A9-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/estebansaiz) [![Donar con PayPal](https://img.shields.io/badge/PayPal-Donar-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/esaiz79)
+
 ## Cuadernos sueltos
 
 ### Guía y examen
